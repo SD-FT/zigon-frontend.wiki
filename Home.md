@@ -1,11 +1,11 @@
-##  Zigon is multimedia streaming social media app created for Gold Birth Pvt Ltd
+**Zigon is multimedia streaming social media app created for Gold Birth Pvt Ltd**
 
-## [Project Timeline.]()
+### [Project Timeline.]()
 
-## Front End
+### Front End
 1. Start planning API's required for the initial Testing of the App.
 
-## Back End
+### Back End
 
 
 

@@ -1,4 +1,4 @@
-# DUE DATE - AUGUST 15
+###  DUE DATE - AUGUST 15
 
 
 ## Phase 1 - Login, user profile and slides page handling and testing (slides video upload from gallery) - June 22th

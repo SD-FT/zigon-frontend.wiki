@@ -4,8 +4,8 @@
 ## Phase 1 - Login, user profile and slides page handling and testing (slides video upload from gallery) - June 22th
 
 1. Login/Auth, Auth includes CREATE PROFILE.
-	
-        * Google Auth
+
+	* Google Auth
 	* Mobile Auth
 	* Apple(last)
 

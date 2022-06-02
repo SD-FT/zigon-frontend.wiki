@@ -3,9 +3,19 @@
 ### [Project Timeline.](https://github.com/SreehariRajeev/zigon/wiki/Project-Timeline)
 
 ### Front End
-1. Start planning API's required for the initial Testing of the App.
+1. Build UIs for -
+ * Profile Page
+ * Slides Page
+ * Login Page
+
+2. Test and Integrate APIs to the above mentioned Pages.
 
 ### Back End
+
+1. Create User API.
+ * API to POST user details and to create user.
+
+
 
 
 

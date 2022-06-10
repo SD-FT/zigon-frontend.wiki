@@ -4,7 +4,7 @@
 
 ### Front End
 1. Build UIs for -
- * Profile Page
+ * Profile Page ✔️
  * Slides Page
  * Login Page
 

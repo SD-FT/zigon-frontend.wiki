@@ -13,8 +13,10 @@
 ### Back End
 
 1. Create User API.
- * API to POST user details and to create user.
-
+ * API to POST user details and to create user. Required Fields - User Name, First Name, Last Name, Email, Mobile, Password, YT link (opt), Insta link (opt).
+2. Login API
+ * Login using email and password (phase 1 authentication).
+ * Should return User Details, Video List, User Stats. 
 
 
 
